@@ -8,6 +8,7 @@ props
   type: 'primary', 'dark', 'shadow'
   disabled: true/false
   isLoading: true/false
+  fullWidth: true/false (should or should not have width: 100% props)
 }
 ```
 <img width="211" alt="Screenshot 2022-10-22 at 10 42 00" src="https://user-images.githubusercontent.com/47758224/197330133-387f4a75-bf24-469b-b0a9-6ba736eaa5b0.png">
