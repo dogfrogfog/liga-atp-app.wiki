@@ -1,7 +1,7 @@
 ## Ui-kit roadmap
 
 ### buttons
-all same size but with different styles
+all same size but with different styles. for loading styles it can be any spinning loader
 props
 ```
 {
