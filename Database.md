@@ -8,16 +8,16 @@
 
 именования таблиц в новой базе данных должно быть без префикса `core_`
 
-_в первой итерации_
-новые именования таблиц:
+_в первой итерации_ (зеленый цвет на скрине "новая схема")
+1. новые именования таблиц:
 - `core_player` -> `players`
 - `core_tournament` -> `tournaments`
 - `core_match` -> `matches`
 
 по идее эти 3 таблицы связаны только меджу собой и могуть функционировать без остальных таблиц
 
-так же в таблице `core_cournament` есть странное поле `associated_tournament_id`, если оно не надо его можно удалить
-
+2. так же в таблице `core_cournament` есть странное поле `associated_tournament_id`, если оно не надо его можно удалить
+3. разобраться зачем нужна таблица `core_tournament_players` и можно ли от нее избавиться
 
 ***
 
@@ -34,4 +34,5 @@ _далее подумать как перенести/переименоват�
 
 
 ### новая схема
-![ligatennisaDB-schema](https://user-images.githubusercontent.com/47758224/199550104-b44ac0a3-8c57-4220-881b-3fabbea7b0a9.png)
+![ligatennisaDB-schema](https://user-images.githubusercontent.com/47758224/199557606-1257837c-867e-4a31-a877-59df05cd1bb6.png)
+
