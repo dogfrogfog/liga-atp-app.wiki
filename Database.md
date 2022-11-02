@@ -6,6 +6,22 @@
 - [ ] переименовать поля при необходимости
 - [ ] переименовать таблицы
 
+именования таблиц в новой базе данных должно быть без префикса `core_`
+
+_в первой итерации _
+новые именования таблиц:
+- `core_player` -> `players`
+- `core_tournament` -> `tournaments`
+- `core_match` -> `matches`
+
+по идее эти 3 таблицы связаны только меджу собой и могуть функционировать без остальных колонок
+
+_далее подумать как перенести/переименовать таблицы с рейтингом_
+таблицы по типу:
+- `core_tournamentpointssingles` переименовать в `tournament_points_singles`
+- `core_rankingssinglecurrent` переименовать в `rankings_single_current`
+и тд
+
 
 ### начальная схема
 ![ligatennisaDB](https://user-images.githubusercontent.com/47758224/199549965-a03b866d-050b-48d3-9995-fb186763abab.png)
