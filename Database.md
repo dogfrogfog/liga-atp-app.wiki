@@ -18,7 +18,7 @@ _в первой итерации_ (зеленый цвет на скрине "�
 новые поля в таблице player
 - [X] age                                           Int
 - [X] job_description                               String? 
-- [ ] years_in_tennis                               String? //Уточняется: лучше указывать дату с, тк нужно будет обновлять поле.
+- [X] in_tennis_from                               Date? //Уточняется: лучше указывать дату с, тк нужно будет обновлять поле.
 - [X] gameplay_style                                String?
 - [X] forehand                                      String?
 - [X] beckhand                                      String?
