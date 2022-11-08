@@ -15,6 +15,16 @@ _в первой итерации_ (зеленый цвет на скрине "�
 - `core_tournament` -> `tournaments`
 - `core_match` -> `matches`
 
+- [ ] новые поля в таблице player
+age                                           Int
+  job_description                               String? 
+  years_in_tennis                               String?
+  gameplay_style                                String?
+  forehand                                      String?
+  beckhand                                      String?
+  insta_link                                    String?
+  is_coach                                      Boolean
+
 по идее эти 3 таблицы связаны только меджу собой и могуть функционировать без остальных таблиц
 
 - [ ] 2. так же в таблице `core_cournament` есть странное поле `associated_tournament_id`, если оно не надо его можно удалить
