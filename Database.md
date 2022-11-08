@@ -15,15 +15,15 @@ _в первой итерации_ (зеленый цвет на скрине "�
 - `core_tournament` -> `tournaments`
 - `core_match` -> `matches`
 
-- [ ] новые поля в таблице player
-- age                                           Int
--  job_description                               String? 
-- years_in_tennis                               String?
-- gameplay_style                                String?
-- forehand                                      String?
-- beckhand                                      String?
-- insta_link                                    String?
-- is_coach                                      Boolean
+новые поля в таблице player
+- [X] age                                           Int
+- [X] job_description                               String? 
+- [ ] years_in_tennis                               String? //Уточняется: лучше указывать дату с, тк нужно будет обновлять поле.
+- [X] gameplay_style                                String?
+- [X] forehand                                      String?
+- [X] beckhand                                      String?
+- [X] insta_link                                    String?
+- [X] is_coach                                      Boolean
 
 по идее эти 3 таблицы связаны только меджу собой и могуть функционировать без остальных таблиц
 
